@@ -1,6 +1,6 @@
 ### 목표 및 계획 🎯
 
-- [백로그]()
+- [백로그](https://docs.google.com/spreadsheets/d/14ETWTOQMzaR63aBryVMFjZjydoQwMfchscMhEh2u-3E/edit#gid=0)
 - [기획서]()
 
 </br>
