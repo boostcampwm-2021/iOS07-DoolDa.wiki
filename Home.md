@@ -2,7 +2,7 @@
 
 - [백로그](https://docs.google.com/spreadsheets/d/14ETWTOQMzaR63aBryVMFjZjydoQwMfchscMhEh2u-3E/edit#gid=0)
 - [기획서]()
-- [Figma](https://www.figma.com/files/project/41329827/Dozzing?fuid=1024140294310692418)
+- [디자인](https://www.figma.com/file/ZQsVay7LA99NUV7sSlyBGG/%EB%94%94%EC%9E%90%EC%9D%B8?node-id=7%3A2)
 
 </br>
 
@@ -21,7 +21,7 @@
 |월| [📕](https://hackmd.io/@Y_B76FeeRPizZr7JOIxW5Q/HycaJa78K) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 |화| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/H11HoWHLt) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 |수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
-|목| [📕]() |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
+|목| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HJ86xdD8K) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 |금| [📕]() |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 
 </br>
