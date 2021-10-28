@@ -9,7 +9,7 @@
 ### 그라운드 룰 🤝
 - [Bool바다의 맹세🔥](https://github.com/boostcampwm-2021/iOS07-Kkantween/wiki/Bool바다의-맹세-🔥)
 - [브랜치 전략]()
-- [Commit convention]()
+- [Commit convention](https://github.com/boostcampwm-2021/iOS07-DoolDa/wiki/Commit-convention)
 - [Coding convention](https://github.com/boostcampwm-2021/iOS07-Kkantween/wiki/Code-Convention)
 
 </br>
