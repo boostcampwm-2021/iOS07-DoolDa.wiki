@@ -2,6 +2,7 @@
 
 - [백로그](https://docs.google.com/spreadsheets/d/14ETWTOQMzaR63aBryVMFjZjydoQwMfchscMhEh2u-3E/edit#gid=0)
 - [기획서]()
+- [Figma](https://www.figma.com/files/project/41329827/Dozzing?fuid=1024140294310692418)
 
 </br>
 
