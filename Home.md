@@ -22,7 +22,7 @@
 |화| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/H11HoWHLt) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 |수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 |목| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HJ86xdD8K) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
-|금| [📕]() |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
+|금| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HyPIbhuUY) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 
 </br>
 
