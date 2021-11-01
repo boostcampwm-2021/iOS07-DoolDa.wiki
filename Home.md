@@ -18,7 +18,7 @@
 
 | Day | Week1 | Week2 | Week3 | Week4 | Week5 | Week6 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|월| [📕](https://hackmd.io/@Y_B76FeeRPizZr7JOIxW5Q/HycaJa78K) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
+|월| [📕](https://hackmd.io/@Y_B76FeeRPizZr7JOIxW5Q/HycaJa78K) |[📙](https://hackmd.io/GCULHUsITmqQyrC5fObzjA) | [📒]() | [📗]() | [📘]() | [📓]() | 
 |화| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/H11HoWHLt) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 |수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 |목| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HJ86xdD8K) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
@@ -30,7 +30,6 @@
 
 | Week |  회의   |  회고 |
 |------|:------:|:-----:|
-| 1주차 |  -     | [🧘]() |
 | 2주차 | [👯](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/BJE5EN2LK/edit) | [🧘]() | 
 | 3주차 | [👯]() | [🧘]() |
 | 4주차 | [👯]() | [🧘]() |
