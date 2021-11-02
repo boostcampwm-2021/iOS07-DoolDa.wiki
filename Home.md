@@ -39,7 +39,7 @@
 </br>
 
 ### 템플릿 목록 🖼
-- [풀리퀘스트 템플릿]()
+- [풀리퀘스트 템플릿](https://github.com/boostcampwm-2021/iOS07-DoolDa/blob/master/.github/PR_TEMPLATE.md)
 - [이슈 템플릿]()
 - [버그 템플릿]()
 
