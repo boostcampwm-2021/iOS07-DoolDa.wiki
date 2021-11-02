@@ -1,8 +1,8 @@
 #### Gitmoji
 
-| Feat | Doc | Chore | Refactor | Fix | Layout |
-|:-:|:-:|:-:|:-:|:-:|:-:|
-|<div style="width:70px;">✨</div>|<div style="width:70px;">:memo:</div>|<div style="width:70px;">🤪</div> | <div style="width:70px;">:recycle:</div> | <div style="width:70px;">🚨</div> | <div style="width:70px;">:art:</div> |
+| Feat | Doc | Chore | Refactor | Fix | Layout | Test |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|<div style="width:70px;">✨</div>|<div style="width:70px;">:memo:</div>|<div style="width:70px;">🤪</div> | <div style="width:70px;">:recycle:</div> | <div style="width:70px;">🚨</div> | <div style="width:70px;">:art:</div> | <div style="width:70px;">🧪</div> |
 
 
 #### 컨벤션
