@@ -20,7 +20,7 @@
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |월| [📕](https://hackmd.io/@Y_B76FeeRPizZr7JOIxW5Q/HycaJa78K) |[📙](https://hackmd.io/GCULHUsITmqQyrC5fObzjA) | [📒]() | [📗]() | [📘]() | [📓]() | 
 |화| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/H11HoWHLt) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/Hkg9j-AIY) | [📒]() | [📗]() | [📘]() | [📓]() | 
-|수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
+|수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/S15d0PJPK) | [📒]() | [📗]() | [📘]() | [📓]() | 
 |목| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HJ86xdD8K) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 |금| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HyPIbhuUY) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 
