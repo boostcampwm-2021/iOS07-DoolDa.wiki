@@ -14,6 +14,13 @@
 
 </br>
 
+### 데모 영상 🧑‍🏫
+| week 1 | week 2 | week 3 | week 4 |  week 5 | week 6 |
+| :--------: | :--------: | :--------: | :--------: |:--------: | :--------: |
+|[📺](https://www.youtube.com/watch?v=xc1JO-4UD9I)|[📺]()|[📺]()|[📺]()| [📺]()| [📺]()|
+
+</br>
+
 ### 데일리 회의록 📅
 
 | Day | Week1 | Week2 | Week3 | Week4 | Week5 | Week6 |
