@@ -24,7 +24,7 @@
 ### 발표 자료 💁‍♂️
 | 주제 | 링크 | 
 | :--------: | :--------: |
-| week2 기술공유 |[📃]()|
+| week2 기술공유 |[📃](https://github.com/boostcampwm-2021/iOS07-DoolDa/wiki/Week2-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)|
 
 </br>
 
