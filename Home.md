@@ -44,7 +44,7 @@
 
 | Week |  회의   |  회고 |
 |------|:------:|:-----:|
-| 2주차 | [👯](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/BJE5EN2LK/edit) | [🧘]() | 
+| 2주차 | [👯](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/BJE5EN2LK/edit) | [🧘](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/rJzFnXMPt) | 
 | 3주차 | [👯]() | [🧘]() |
 | 4주차 | [👯]() | [🧘]() |
 | 5주차 | [👯]() | [🧘]() |
