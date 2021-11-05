@@ -15,9 +15,9 @@
 </br>
 
 ### 데모 영상 🧑‍🏫
-| week 1 | week 2 | week 3 | week 4 |  week 5 | week 6 |
+| week 2 | week 3 | week 4 |  week 5 | week 6 |
 | :--------: | :--------: | :--------: | :--------: |:--------: | :--------: |
-|[📺](https://www.youtube.com/watch?v=xc1JO-4UD9I)|[📺]()|[📺]()|[📺]()| [📺]()| [📺]()|
+|[📺](https://www.youtube.com/watch?v=xc1JO-4UD9I)|[📺]()|[📺]()|[📺]()| [📺]()|
 
 </br>
 
