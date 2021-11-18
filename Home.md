@@ -32,11 +32,11 @@
 
 | Day | Week1 | Week2 | Week3 | Week4 | Week5 | Week6 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|월| [📕](https://hackmd.io/@Y_B76FeeRPizZr7JOIxW5Q/HycaJa78K) |[📙](https://hackmd.io/GCULHUsITmqQyrC5fObzjA) | [📒]() | [📗]() | [📘]() | [📓]() | 
-|화| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/H11HoWHLt) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/Hkg9j-AIY) | [📒]() | [📗](https://hackmd.io/5QR_3ZzlSgWhJrTpG7oJAw) | [📘]() | [📓]() | 
-|수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/S15d0PJPK) | [📒]() | 🤪 | [📘]() | [📓]() | 
-|목| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HJ86xdD8K) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/rJa7sDqvK) | [📒]() | [📗](https://hackmd.io/4M0tviNbSFaiiIjy_PbB0w) | [📘]() | [📓]() | 
-|금| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HyPIbhuUY) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
+|월| [📕](https://hackmd.io/@Y_B76FeeRPizZr7JOIxW5Q/HycaJa78K) |[📙](https://hackmd.io/GCULHUsITmqQyrC5fObzjA) | 🤪 | 🤪 | [📘]() | [📓]() | 
+|화| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/H11HoWHLt) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/Hkg9j-AIY) | [📒](https://hackmd.io/zG1t7wqMRZKRewwv3ekJ_A) | [📗](https://hackmd.io/5QR_3ZzlSgWhJrTpG7oJAw) | [📘]() | [📓]() | 
+|수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/S15d0PJPK) | [📒](https://hackmd.io/uTt5Q3wjTzO7Kw_xScyKHQ) | 🤪 | [📘]() | [📓]() | 
+|목| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HJ86xdD8K) |[📙](https://hackmd.io/thewC8IcQp-yX90GA_kLpA) | [📒](https://hackmd.io/diUHH6P1QGGitcF_t6ey8g) | [📗](https://hackmd.io/4M0tviNbSFaiiIjy_PbB0w) | [📘]() | [📓]() | 
+|금| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HyPIbhuUY) |🤪 | 🤪 | [📗]() | [📘]() | [📓]() | 
 
 </br>
 
