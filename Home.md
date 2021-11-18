@@ -33,9 +33,9 @@
 | Day | Week1 | Week2 | Week3 | Week4 | Week5 | Week6 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |월| [📕](https://hackmd.io/@Y_B76FeeRPizZr7JOIxW5Q/HycaJa78K) |[📙](https://hackmd.io/GCULHUsITmqQyrC5fObzjA) | [📒]() | [📗]() | [📘]() | [📓]() | 
-|화| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/H11HoWHLt) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/Hkg9j-AIY) | [📒]() | [📗]() | [📘]() | [📓]() | 
-|수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/S15d0PJPK) | [📒]() | [📗]() | [📘]() | [📓]() | 
-|목| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HJ86xdD8K) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/rJa7sDqvK) | [📒]() | [📗]() | [📘]() | [📓]() | 
+|화| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/H11HoWHLt) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/Hkg9j-AIY) | [📒]() | [📗](https://hackmd.io/5QR_3ZzlSgWhJrTpG7oJAw) | [📘]() | [📓]() | 
+|수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/S15d0PJPK) | [📒]() | 🤪 | [📘]() | [📓]() | 
+|목| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HJ86xdD8K) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/rJa7sDqvK) | [📒]() | [📗](https://hackmd.io/4M0tviNbSFaiiIjy_PbB0w) | [📘]() | [📓]() | 
 |금| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HyPIbhuUY) |[📙]() | [📒]() | [📗]() | [📘]() | [📓]() | 
 
 </br>
@@ -44,9 +44,9 @@
 
 | Week |  회의   |  회고 |
 |------|:------:|:-----:|
-| 2주차 | [👯](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/BJE5EN2LK/edit) | [🧘](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/rJzFnXMPt) | 
-| 3주차 | [👯]() | [🧘](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/rJSwRoowY) |
-| 4주차 | [👯]() | [🧘]() |
+| 2주차 | [👯](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/BJE5EN2LK) | [🧘](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/rJzFnXMPt) | 
+| 3주차 | [👯](https://hackmd.io/lb9l_QMzTvKLvC6YiQpCcg) | [🧘](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/rJSwRoowY) |
+| 4주차 | [👯](https://hackmd.io/mBn-fDcLQ42JfN9v4zhPMw) | [🧘]() |
 | 5주차 | [👯]() | [🧘]() |
 | 6주차 | [👯]() | [🧘]() |
 
