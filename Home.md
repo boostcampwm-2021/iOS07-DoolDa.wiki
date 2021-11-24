@@ -32,11 +32,11 @@
 
 | Day | Week1 | Week2 | Week3 | Week4 | Week5 | Week6 |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|월| [📕](https://hackmd.io/@Y_B76FeeRPizZr7JOIxW5Q/HycaJa78K) |[📙](https://hackmd.io/GCULHUsITmqQyrC5fObzjA) | 🤪 | 🤪 | [📘]() | [📓]() | 
-|화| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/H11HoWHLt) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/Hkg9j-AIY) | [📒](https://hackmd.io/zG1t7wqMRZKRewwv3ekJ_A) | [📗](https://hackmd.io/5QR_3ZzlSgWhJrTpG7oJAw) | [📘]() | [📓]() | 
-|수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/S15d0PJPK) | [📒](https://hackmd.io/uTt5Q3wjTzO7Kw_xScyKHQ) | 🤪 | [📘]() | [📓]() | 
+|월| [📕](https://hackmd.io/@Y_B76FeeRPizZr7JOIxW5Q/HycaJa78K) |[📙](https://hackmd.io/GCULHUsITmqQyrC5fObzjA) | 🤪 | 🤪 | 🤪 | [📓]() | 
+|화| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/H11HoWHLt) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/Hkg9j-AIY) | [📒](https://hackmd.io/zG1t7wqMRZKRewwv3ekJ_A) | [📗](https://hackmd.io/5QR_3ZzlSgWhJrTpG7oJAw) | [📘](https://hackmd.io/kIz-JGZxSaaEZrlDRVci6g) | [📓]() | 
+|수| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/r1R04ULIY) |[📙](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/S15d0PJPK) | [📒](https://hackmd.io/uTt5Q3wjTzO7Kw_xScyKHQ) | 🤪 | [📘](https://hackmd.io/k7_2g5iNQLa8BQlB9KtKFA) | [📓]() | 
 |목| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HJ86xdD8K) |[📙](https://hackmd.io/thewC8IcQp-yX90GA_kLpA) | [📒](https://hackmd.io/diUHH6P1QGGitcF_t6ey8g) | [📗](https://hackmd.io/4M0tviNbSFaiiIjy_PbB0w) | [📘]() | [📓]() | 
-|금| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HyPIbhuUY) |🤪 | 🤪 | [📗]() | [📘]() | [📓]() | 
+|금| [📕](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/HyPIbhuUY) |🤪 | 🤪 | 🤪 | [📘]() | [📓]() | 
 
 </br>
 
@@ -46,8 +46,8 @@
 |------|:------:|:-----:|
 | 2주차 | [👯](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/BJE5EN2LK) | [🧘](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/rJzFnXMPt) | 
 | 3주차 | [👯](https://hackmd.io/lb9l_QMzTvKLvC6YiQpCcg) | [🧘](https://hackmd.io/@nVAXtEToQ1yamJA9myPnKA/rJSwRoowY) |
-| 4주차 | [👯](https://hackmd.io/mBn-fDcLQ42JfN9v4zhPMw) | [🧘]() |
-| 5주차 | [👯]() | [🧘]() |
+| 4주차 | [👯](https://hackmd.io/mBn-fDcLQ42JfN9v4zhPMw) | [🧘](https://hackmd.io/J8_OPK1rQY6Pdv84WXZqkQ) |
+| 5주차 | [👯](https://hackmd.io/DVEG0TvASdGP53Z8iqZ-AQ) | [🧘]() |
 | 6주차 | [👯]() | [🧘]() |
 
 </br>
