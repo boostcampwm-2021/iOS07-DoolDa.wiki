@@ -17,7 +17,7 @@
 ### 데모 영상 🧑‍🏫
 | week 2 | week 3 | week 4 |  week 5 | week 6 |
 | :--------: | :--------: | :--------: | :--------: |:--------: |
-|[📺](https://www.youtube.com/watch?v=xc1JO-4UD9I)|[📺]()|[📺]()|[📺]()| [📺]()|
+|[📺](https://www.youtube.com/watch?v=xc1JO-4UD9I)|[📺](https://youtu.be/QWt4YS0qDSc)|[📺](https://youtu.be/gewAZEB-Dvw)|[📺](https://youtu.be/uQkQAZioVN8)| [📺](https://www.youtube.com/watch?v=C_5ZESJ4ukw)|
 
 </br>
 
