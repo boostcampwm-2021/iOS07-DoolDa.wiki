@@ -25,6 +25,7 @@
 | 주제 | 링크 | 
 | :--------: | :--------: |
 | week2 기술공유 |[📃](https://github.com/boostcampwm-2021/iOS07-DoolDa/wiki/Week2-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)|
+| week4 기술공유 |[📃](https://docs.google.com/presentation/d/1ufQMAI4EfKQ9S0PX3FW1hJ6DdzTATDYx/edit?usp=sharing&ouid=105828398446193969327&rtpof=true&sd=true)|
 
 </br>
 
