@@ -29,6 +29,9 @@
 
 </br>
 
+### 🔥타는 기술포스트
+지금바로 >> [보러가기](https://github.com/boostcampwm-2021/iOS07-DoolDa/wiki/%F0%9F%94%A5%EB%B0%94%EB%8B%A4%EC%9D%98-%EA%B8%B0%EC%88%A0%ED%8F%AC%EC%8A%A4%ED%8A%B8) << 전원 깃헙 스타 100% 증정 $$
+
 ### 데일리 회의록 📅
 
 | Day | Week1 | Week2 | Week3 | Week4 | Week5 | Week6 |
