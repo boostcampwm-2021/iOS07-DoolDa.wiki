@@ -1,7 +1,8 @@
 ### 목표 및 계획 🎯
 
 - [백로그](https://docs.google.com/spreadsheets/d/14ETWTOQMzaR63aBryVMFjZjydoQwMfchscMhEh2u-3E/edit?usp=sharing)
-- [기획서(Figma)](https://www.figma.com/files/project/41329827/Dozzing?fuid=790909814629690428)
+- [아키텍쳐(Figma)](https://www.figma.com/file/wHnMG5vJU611fuC8NLB1Ew/Dev)
+- [와이어프레임(Figma)](https://www.figma.com/file/ZQsVay7LA99NUV7sSlyBGG/%EB%94%94%EC%9E%90%EC%9D%B8)
 - [디자인](https://www.figma.com/file/ZQsVay7LA99NUV7sSlyBGG/%EB%94%94%EC%9E%90%EC%9D%B8?node-id=7%3A2)
 
 </br>
